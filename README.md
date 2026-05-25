@@ -7,7 +7,7 @@ git clone <repository-url>
 ## Database Setup and Migration
 
 1. Open PostgreSQL.
-2. Create a database named `product_management_sytem`.
+2. Create a database named `product_management_system`.
 3. Change the connection string in `backend/backend/appsettings.json`.
    - Note: `appsettings.json` contains local configuration and should not be pushed to GitHub.
 4. Open a terminal and cd backend/backend.
